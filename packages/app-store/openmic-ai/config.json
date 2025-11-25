@@ -1,0 +1,16 @@
+{
+  "/*": "Don't modify slug - If required, do it using cli edit command",
+  "name": "Openmic.ai",
+  "slug": "openmic-ai",
+  "type": "openmic-ai_automation",
+  "logo": "icon.png",
+  "url": "https://docs.openmic.ai/agents/custom-functions/call-booking",
+  "variant": "automation",
+  "categories": ["automation"],
+  "publisher": "Openmic AI",
+  "email": "team@openmic.ai",
+  "description": "Connect Cal.com to Openmic.ai and enable appointment scheduling for your AI agents.",
+  "isTemplate": false,
+  "__createdUsingCli": true,
+  "__template": "link-as-an-app"
+}

@@ -12,6 +12,7 @@ export const REDIRECT_APPS = [
   "linear",
   "millis-ai",
   "monobot",
+  "openmic-ai",
   "retell-ai",
   "synthflow",
   "telli",

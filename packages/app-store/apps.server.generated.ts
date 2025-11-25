@@ -64,6 +64,7 @@ export const apiHandlers = {
   nextcloudtalk: import("./nextcloudtalk/api"),
   office365calendar: import("./office365calendar/api"),
   office365video: import("./office365video/api"),
+  "openmic-ai": import("./openmic-ai/api"),
   paypal: import("./paypal/api"),
   ping: import("./ping/api"),
   pipedream: import("./pipedream/api"),
